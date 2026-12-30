@@ -1,0 +1,28 @@
+{
+    "groupId": "com.github.panwaramit.easy",
+    "id": "easysociallogin",
+    "name": "Easy Social Login",
+    "version": "1.0.0",
+    "easyVersion": "2612",
+    "description": "What the logins with Google and Apple have in common: checks who somebody is, finds or creates the customer, and lets SAP Commerce sign them in.",
+    "documentation": "https://github.com/panwar-amit/easy-logins/blob/main/easysociallogin/README.md",
+    "authors": [
+        "Amit Panwar"
+    ],
+    "vendor": "Amit Panwar",
+    "tags": [
+        "login",
+        "occ"
+    ],
+    "requires": {
+        "commerce": [
+            "easyrest",
+            "easyrestocc",
+            "oauth2commons",
+            "authorizationserver",
+            "commercefacades",
+            "commerceservices"
+        ]
+    },
+    "requiredForStartup": true
+}

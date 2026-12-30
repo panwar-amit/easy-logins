@@ -1,0 +1,22 @@
+{
+    "groupId": "com.github.panwaramit.easy",
+    "id": "easyapplelogin",
+    "name": "Easy Apple Login",
+    "version": "1.0.0",
+    "easyVersion": "2612",
+    "description": "Lets customers sign in to the storefront with Apple.",
+    "documentation": "https://github.com/panwar-amit/easy-logins/blob/main/easyapplelogin/README.md",
+    "authors": [
+        "Amit Panwar"
+    ],
+    "vendor": "Amit Panwar",
+    "tags": [
+        "login",
+        "apple"
+    ],
+    "requires": {
+        "easy": [
+            "com.github.panwaramit.easy:easysociallogin"
+        ]
+    }
+}

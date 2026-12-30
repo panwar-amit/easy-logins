@@ -1,0 +1,116 @@
+{
+  "itemtypes": [
+    {
+      "code": "EasyLoginIdentity",
+      "name": [
+        {
+          "lang": "en",
+          "value": "Connected login"
+        }
+      ],
+      "autocreate": "true",
+      "generate": "true",
+      "superType": "GenericItem",
+      "modelClassName": "EasyLoginIdentityModel",
+      "deployment": {
+        "table": "easyloginidentities",
+        "typecode": "28761"
+      },
+      "attributes": [
+        {
+          "qualifier": "identityKey",
+          "type": "java.lang.String",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Key"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_identitykey"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "false",
+            "write": "false",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "provider",
+          "type": "java.lang.String",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Provider"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_provider"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "false",
+            "write": "false",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "customer",
+          "type": "Customer",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Customer"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_customer"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "false",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          },
+          "typeClass": "de.hybris.platform.core.model.user.CustomerModel"
+        }
+      ],
+      "indexes": [
+        {
+          "name": "easyLoginKeyIdx",
+          "unique": "true",
+          "keys": [
+            {
+              "attribute": "identityKey"
+            }
+          ]
+        },
+        {
+          "name": "easyLoginCustomerIdx",
+          "unique": "false",
+          "keys": [
+            {
+              "attribute": "customer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

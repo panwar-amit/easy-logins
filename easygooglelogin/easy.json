@@ -1,0 +1,22 @@
+{
+    "groupId": "com.github.panwaramit.easy",
+    "id": "easygooglelogin",
+    "name": "Easy Google Login",
+    "version": "1.0.0",
+    "easyVersion": "2612",
+    "description": "Lets customers sign in to the storefront with Google.",
+    "documentation": "https://github.com/panwar-amit/easy-logins/blob/main/easygooglelogin/README.md",
+    "authors": [
+        "Amit Panwar"
+    ],
+    "vendor": "Amit Panwar",
+    "tags": [
+        "login",
+        "google"
+    ],
+    "requires": {
+        "easy": [
+            "com.github.panwaramit.easy:easysociallogin"
+        ]
+    }
+}

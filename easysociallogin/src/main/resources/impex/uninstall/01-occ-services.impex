@@ -1,0 +1,6 @@
+REMOVE EasyRest; name[unique = true]
+               ; easyLogins
+               ; easyLoginToken
+
+REMOVE EasyRestGroup; name[unique = true]
+                    ; Easy Logins

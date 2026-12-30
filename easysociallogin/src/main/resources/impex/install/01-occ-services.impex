@@ -1,0 +1,7 @@
+INSERT_UPDATE EasyRestGroup; name[unique = true]
+                           ; Easy Logins
+
+# Both are for visitors who are not signed in yet
+INSERT_UPDATE EasyRest; name[unique = true]; easyRestGroup(name); path[unique = true]              ; method(code)[unique = true]; format(code); contentType(code); authenticationMethod(code); type(code)    ; csrf  ; cacheControl(code); springBean
+                      ; easyLogins         ; Easy Logins        ; {baseSiteId}/easy/logins         ; GET                        ; NONE        ; JSON             ; NONE                      ; EASY_REST_OCC ; false ; NO_STORE          ; easyLoginsController
+                      ; easyLoginToken     ; Easy Logins        ; {baseSiteId}/easy/logins/token   ; POST                       ; JSON        ; JSON             ; NONE                      ; EASY_REST_OCC ; false ; NO_STORE          ; easyLoginTokenController
