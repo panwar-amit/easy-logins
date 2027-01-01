@@ -22,7 +22,7 @@ Without it, the login is not offered. It is no secret: every browser gets it. **
 
 **3. Install** [easysociallogin](../easysociallogin/README.md), then this extension, as the [main README](../README.md) says.
 
-**4. Add the library** [easy-google-login-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-google-login) to the storefront.
+**4. Add the library** [@amitpanwar/easy-google-login-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-google-login) to the storefront.
 
 A change at Google can take some minutes. "The given client ID is not found" means a wrong client ID, and "The given origin is not allowed" a missing address in step 1.
 

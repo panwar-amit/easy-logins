@@ -4,8 +4,8 @@ Sign in with Google and with Apple for SAP Commerce. The extensions use the [Eas
 
 | Extension | Does | Library for the storefront |
 |---|---|---|
-| [easygooglelogin](easygooglelogin/README.md) | Login with Google | [easy-google-login-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-google-login) |
-| [easyapplelogin](easyapplelogin/README.md) | Login with Apple | [easy-apple-login-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-apple-login) |
+| [easygooglelogin](easygooglelogin/README.md) | Login with Google | [@amitpanwar/easy-google-login-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-google-login) |
+| [easyapplelogin](easyapplelogin/README.md) | Login with Apple | [@amitpanwar/easy-apple-login-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-apple-login) |
 | [easysociallogin](easysociallogin/README.md) | What both need: checks the login, finds or creates the customer | |
 
 ## Add this repository to SAP Commerce

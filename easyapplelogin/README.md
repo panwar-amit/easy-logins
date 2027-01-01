@@ -20,7 +20,7 @@ Without it, the login is not offered. It is no secret: every browser gets it. **
 
 **3. Install** [easysociallogin](../easysociallogin/README.md), then this extension, as the [main README](../README.md) says.
 
-**4. Add the library** [easy-apple-login-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-apple-login) to the storefront.
+**4. Add the library** [@amitpanwar/easy-apple-login-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-apple-login) to the storefront.
 
 **`localhost` does not work.** Apple wants a public domain with HTTPS.
 
